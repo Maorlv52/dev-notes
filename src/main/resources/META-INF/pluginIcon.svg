@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <!-- Document base with gradient -->
+  <defs>
+    <linearGradient id="docGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C6FF8"/>
+      <stop offset="100%" stop-color="#5B4ED6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="5" y="4" width="30" height="32" rx="5" fill="url(#docGrad)"/>
+
+  <!-- Folded corner -->
+  <path d="M25 4v7a1 1 0 001 1h7L25 4z" fill="#A79BFF"/>
+
+  <!-- dev text -->
+  <text x="20" y="22" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">dev</text>
+
+  <!-- Note lines -->
+  <line x1="10" y1="27" x2="26" y2="27" stroke="#C4BFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="10" y1="31" x2="20" y2="31" stroke="#C4BFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Pencil accent -->
+  <g transform="translate(24, 29) rotate(-40)">
+    <rect x="0" y="0" width="8" height="2.5" rx="0.5" fill="#FCD34D"/>
+    <polygon points="8,0 10.5,1.25 8,2.5" fill="#F59E0B"/>
+  </g>
+</svg>

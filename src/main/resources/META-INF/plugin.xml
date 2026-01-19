@@ -1,0 +1,26 @@
+<idea-plugin>
+    <id>com.example.devnotes</id>
+    <name>Dev Notes</name>
+    <vendor>Example</vendor>
+
+    <description>
+        A global Dev Notes tool window that provides a curated UI for managing text and Markdown scratch files.
+        Notes persist across projects and IDE restarts using JetBrains Scratches.
+    </description>
+
+    <!-- Platform dependency only - uses built-in Scratches feature -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Application-level service for notes management -->
+        <applicationService
+            serviceImplementation="com.example.notes.NotesService"/>
+
+        <!-- Tool window registration - LEFT anchor -->
+        <toolWindow
+            id="Dev Notes"
+            anchor="left"
+            icon="/icons/notes.svg"
+            factoryClass="com.example.notes.NotesToolWindowFactory"/>
+    </extensions>
+</idea-plugin>

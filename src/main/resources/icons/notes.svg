@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Paper background -->
+  <path d="M3 1.5h7l3 3v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-12a1 1 0 0 1 1-1z" fill="#4A86C7" fill-opacity="0.15"/>
+  <!-- Paper outline -->
+  <path d="M3 2h7l3 3v9.5H3V2z" fill="none" stroke="#4A86C7" stroke-width="1"/>
+  <!-- Folded corner -->
+  <path d="M10 2v3h3" fill="none" stroke="#4A86C7" stroke-width="1"/>
+  <!-- Text lines -->
+  <line x1="5" y1="7" x2="11" y2="7" stroke="#6E9FD4" stroke-width="1" stroke-linecap="round"/>
+  <line x1="5" y1="9.5" x2="11" y2="9.5" stroke="#6E9FD4" stroke-width="1" stroke-linecap="round"/>
+  <line x1="5" y1="12" x2="9" y2="12" stroke="#6E9FD4" stroke-width="1" stroke-linecap="round"/>
+</svg>
